@@ -1,0 +1,442 @@
+/* Pengaturan Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f4f6f3;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* 1. NAVBAR */
+.navbar {
+    background-color: #2f3b28;
+    padding: 15px 0;
+    color: white;
+}
+
+.navbar-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-logo {
+    font-size: 10px;
+    font-weight: bold;
+    color: white;
+}
+
+.navbar-logo img {
+    width: auto;
+    height: 100px;
+    object-fit: contain;
+    vertical-align:middle;
+    margin-right: 10px;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 100px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color:white;
+}
+
+.btn-pesan {
+
+    background-color: #FFE26D;
+    color: #1f261b;
+    padding: 8px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.btn-pesan-bawah {
+    background-color:tomato;
+}
+
+
+/* 2. HERO SECTION */
+.hero {
+    background-color: #BDCC88;
+    color: white;
+    padding: 80px 0;
+}
+
+.hero-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.hero-teks {
+    flex: 1;
+}
+
+.sub-judul {
+    color: white;
+    font-weight: bold;
+    font-size: 40px;
+    margin-bottom: 200px;
+    
+}
+
+.hero-teks h1 {
+    font-size: 70px;
+    line-height: 1;
+    margin-bottom: 10px;
+    margin-top: -200px;
+    text-align: center;
+}
+
+.tagline {
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+}
+
+.hero-img img {
+    width: 300px;
+    height: auto;
+    border-radius: 15px;
+}
+
+/* 3. KEUNGGULAN BAR */
+.keunggulan {
+    background-color: #465738;
+    color: white;
+    padding: 18px 0;
+}
+
+.keunggulan-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.keunggulan-logo {
+    font-size: 16px;
+    color: #d9e6d2;
+}
+
+
+/* 4. MENU SECTION */
+.menu-section {
+    padding: 35px 0 45px 0;
+    background-color:#99AD7A;
+}
+
+.section-header {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+.badge-menu {
+    background-color: #2f3b28;
+    color:white;
+    padding: 25px 100px;
+    border-radius: 0px;
+    font-size: 13px;
+    font-weight: bold;
+    transform: translatex(155px) translateY(-35px);
+    
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+    align-items: start; /* Tinggi tiap kotak mengikuti isi gambar & teks masing-masing */
+}
+
+.menu-card {
+    background-color: #ffffff;
+    border-radius: 14px;
+    padding: 12px; /* Jarak tipis seragam di sekeliling gambar */
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.menu-card img {
+    width: 100%;
+    height: 190px; /* Sesuaikan tinggi gambar gelas agar proporsional dengan kotak */
+    object-fit: contain; /* Menjaga seluruh gelas & topping utuh tanpa terpotong */
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.menu-card p {
+    font-size: 11px;
+    font-weight: bold;
+    color: #2f3b28;
+    line-height: 1.3;
+}
+
+/* PEMBATAS HIJAU */
+.pembatas {
+    background-color: #5b6d49;
+    color: white;
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-around;
+    font-weight: bold;
+    font-size: 25px;
+    letter-spacing: 2px;
+    font-family: jockey one;
+    
+}
+
+/* 5. TENTANG SECTION */
+.tentang {
+    padding: 45px 0;
+    background-color: #BDCC88;
+}
+
+.tentang-box {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.tentang-img img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #5b6d49;
+}
+
+.tentang-teks p {
+    font-size: 19px;
+    line-height: 1.7;
+    color: black;
+}
+
+/* 6. TESTIMONI SECTION */
+.testimoni {
+    padding: 40px 0;
+    background-color: #E8F0CA;
+}
+
+.judul-testimoni {
+    text-align: center;
+    color: black;
+    margin-bottom: 30px;
+    font-size: 35px;
+    font-family: jockey one;
+}
+
+.testi-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.testi-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    max-width: 75%;
+}
+
+.testi-item.kiri {
+    align-self: flex-start;
+}
+
+.testi-item.kanan {
+    align-self: flex-end;
+    text-align: right;
+}
+
+.avatar {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #5b6d49;
+}
+
+.bubble {
+    background-color: white;
+    padding: 15px 20px;
+    border-radius: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.bubble h4 {
+    color: #465738;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.bubble p {
+    font-size: 13px;
+    color: #555;
+}
+
+/* 7. BANNER CTA */
+.cta {
+    padding: 30px 0;
+    background-color: #E8F0CA;
+}
+
+.cta-box {
+    background-color: #BDCC88;
+    border-radius: 15px;
+    padding: 25px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.cta-box img {
+    display: block;
+    width: 140px;
+    height: auto;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.cta-teks {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.cta-teks h2 {
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 45px;
+    margin-bottom: 3px;
+}
+
+.cta-teks p {
+    width: 100%;
+    text-align: center;
+    font-size: 25px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.btn-pesan-bawah {
+    align-self: flex-start;
+    background-color: #FFE26D;
+    color: black;
+    padding: 10px 24px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    display: inline-block;
+    width: max-content;
+}
+
+.btn-pesan-bawah:hover {
+    background-color:tomato;
+}
+
+/* 8. FOOTER */
+.footer {
+    background-color: #99AD7A;
+    padding: 25px 0;
+    color: white;
+}
+
+.footer-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.footer-logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.footer-kontak {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+    max-width: 600px;
+
+}
+
+.kotak-item {
+    text-decoration: none;
+    color:white;
+    font-weight: bold;
+    font-size: 19px;
+    display: flexa;
+    align-items: center;
+    flex-direction: row-reverse;
+    text-align: left;
+}
+
+.kota-item i {
+    margin-top: 1px;
+    font-size: 18px;
+}
+.kota-item-spand{
+    flex: 1;
+    min-width: 0;
+}
+
+.link-ig-spand{
+    word-break: break-all;
+    overflow-wrap: break-word;
+}
+
+/* RESPONSIVE UNTUK LAYAR HP */
+@media (max-width: 768px) {
+    .hero-box,
+    .tentang-box,
+    .keunggulan-box,
+    .cta-box,
+    .footer-box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .testi-item {
+        max-width: 100%;
+    }
+}
